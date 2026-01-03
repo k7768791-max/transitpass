@@ -1,0 +1,7 @@
+{
+  "name": "TransitPass Pro",
+  "description": "A comprehensive online bus pass reservation and verification system for modern transit authorities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
